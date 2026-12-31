@@ -1,0 +1,23 @@
+{
+  "name": "fortran-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "AI.js",
+  "scripts": {
+    "start": "node AI.js"
+  },
+  "author": "Kn3ghtfall",
+  "license": "UNLICENSED",
+  "description": "What you're seeing is Advanced Warfare",
+  "dependencies": {
+    "axios": "^1.23.0",
+    "connect-redis": "^11.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "redis": "^6.4.0",
+    "tiktoken": "^1.0.22",
+    "wikipedia": "^2.5.0"
+  }
+}
